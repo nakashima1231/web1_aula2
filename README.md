@@ -1,2 +1,1 @@
-# web1_aula2
-Aula 2 - 24/02
+# Aula 2 - Desenvolvimento Web 24/02/2026
